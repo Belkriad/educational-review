@@ -1,0 +1,6 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "https-sonarqube-wss-15-lan",
+        "projectKey": "queue_auth-tg_auth-tg-core_b7a0e6ad-ede1-4216-b136-f8320de7788b"
+    }
+}
